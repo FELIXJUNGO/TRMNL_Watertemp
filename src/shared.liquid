@@ -16,3 +16,6 @@
     Ideale Badetemperatur
   {% endif %}
 {% endcapture %}
+
+{% comment %} Difference to the lake level shown on maps (406 m ü. M.), in cm {% endcomment %}
+{% assign level_diff = values.water_level.value | minus: 406.0 | times: 100 | round %}

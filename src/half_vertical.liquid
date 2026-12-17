@@ -1,0 +1,10 @@
+<div class="view view--{{ size }}">
+  <div class="layout layout--col flex--center-x flex--center-y gap--medium">
+    <span class="value value--giga lg:value--mega">{{ water_temp }}°C</span>
+    <span class="value value--large">{% if values.water_level.value %}{% if level_diff > 0 %}+{% endif %}{{ level_diff }} cm{% else %}–{% endif %}</span>
+  </div>
+  <div class="title_bar">
+    <span class="title">Mythenquai</span>
+    <span class="instance">{{ measured_at }}</span>
+  </div>
+</div>
