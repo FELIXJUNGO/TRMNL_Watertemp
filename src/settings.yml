@@ -1,18 +1,9 @@
----
-strategy: webhook
+name: Zürichsee · Mythenquai
+strategy: polling
 no_screen_padding: 'no'
 dark_mode: 'no'
 static_data: ''
 polling_verb: get
-framework_version: 3.4.7
-serverless_language: ''
-refresh_interval_floor: '60'
-polling_url: ''
+polling_url: 'https://tecdottir.metaodi.ch/measurements/mythenquai?startDate={{ "now" | date: "%s" | minus: 86400 | date: "%Y-%m-%d" }}&sort=timestamp_cet%20desc&limit=1'
 polling_headers: ''
-polling_body: ''
-id: 573197
-oauth_enabled: 'false'
-oauth_pkce_enabled: 'no'
-name: Wassertemperatur Wollishofen
-description: ''
-refresh_interval: 60
+refresh_interval: 15
