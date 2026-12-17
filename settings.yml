@@ -1,16 +1,9 @@
----
-strategy:
-no_screen_padding:
-dark_mode:
-static_data:
-polling_verb:
-framework_version:
-serverless_language:
-refresh_interval_floor:
-polling_url:
-polling_headers:
-polling_body:
-id: 570056
-name: Wassertemperatur Zürichsee
-description:
-refresh_interval:
+name: Zürichsee · Mythenquai
+strategy: polling
+no_screen_padding: 'no'
+dark_mode: 'no'
+static_data: ''
+polling_verb: get
+polling_url: 'https://herokuapp.com'
+polling_headers: ''
+refresh_interval: 15
