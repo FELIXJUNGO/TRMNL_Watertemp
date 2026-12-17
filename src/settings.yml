@@ -1,9 +1,18 @@
-name: Zürichsee · Mythenquai
+---
 strategy: polling
 no_screen_padding: 'no'
 dark_mode: 'no'
 static_data: ''
 polling_verb: get
-polling_url: 'https://herokuapp.com'
+framework_version: 3.4.7
+serverless_language: ''
+refresh_interval_floor: '60'
+polling_url: ''
 polling_headers: ''
-refresh_interval: 15
+polling_body: ''
+id: 573197
+oauth_enabled: 'false'
+oauth_pkce_enabled: 'no'
+name: Wassertemperatur Wollishofen
+description: ''
+refresh_interval: 60

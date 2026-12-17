@@ -1,9 +1,0 @@
-name: Zürichsee · Mythenquai
-strategy: polling
-no_screen_padding: 'no'
-dark_mode: 'no'
-static_data: ''
-polling_verb: get
-polling_url: 'https://herokuapp.com'
-polling_headers: ''
-refresh_interval: 15
