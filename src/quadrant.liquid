@@ -1,7 +1,7 @@
 <div class="layout" style="width: 100%; height: 100%;">
   <div style="box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 8px; width: 100%; height: 100%; padding: 16px 24px 8px;">
     <span class="title">Wassertemperatur Zürichsee</span>
-    <span class="value value--xlarge">{{ water_temp }}°C</span>
+    <span class="value value--large">{{ water_temp }}°C</span>
     <span class="value">Pegelstand {% if values.water_level.value %}{% if level_diff > 0 %}+{% endif %}{{ level_diff }} cm{% else %}–{% endif %}</span>
     <svg viewBox="0 0 360 80" style="width: 90%; height: auto; max-height: 68px; flex-shrink: 1; min-height: 0; margin-top: auto;">
       <path d="M8 62 C50 76 90 62 135 40 C175 20 205 6 234 14 C262 22 270 44 258 54 C254 38 228 30 219 45 C210 62 228 72 258 70 C292 68 322 52 352 64" fill="none" stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
