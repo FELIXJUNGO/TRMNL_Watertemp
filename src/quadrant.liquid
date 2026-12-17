@@ -1,14 +1,9 @@
-<div class="layout" style="position: relative; width: 100%; height: 100%;">
-  <svg viewBox="0 0 400 200" preserveAspectRatio="none" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
-    <path d="M7 7 Q19 -3 31 7 Q43 17 55 7 Q67 -3 79 7 Q91 17 104 7 Q116 -3 128 7 Q140 17 152 7 Q164 -3 176 7 Q188 17 200 7 Q212 -3 224 7 Q236 17 248 7 Q260 -3 272 7 Q284 17 296 7 Q309 -3 321 7 Q333 17 345 7 Q357 -3 369 7 Q381 17 393 7 Q403 19 393 30 Q383 42 393 54 Q403 65 393 77 Q383 88 393 100 Q403 112 393 123 Q383 135 393 146 Q403 158 393 170 Q383 181 393 193 Q381 203 369 193 Q357 183 345 193 Q333 203 321 193 Q309 183 296 193 Q284 203 272 193 Q260 183 248 193 Q236 203 224 193 Q212 183 200 193 Q188 203 176 193 Q164 183 152 193 Q140 203 128 193 Q116 183 104 193 Q91 203 79 193 Q67 183 55 193 Q43 203 31 193 Q19 183 7 193 Q-3 181 7 170 Q17 158 7 146 Q-3 135 7 123 Q17 112 7 100 Q-3 88 7 77 Q17 65 7 54 Q-3 42 7 30 Q17 19 7 7 Z" fill="none" stroke="black" stroke-width="2" vector-effect="non-scaling-stroke"/>
-  </svg>
-  <div style="position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; width: 100%; height: 100%;">
+<div class="layout" style="width: 100%; height: 100%;">
+  <div style="box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; width: 100%; height: 100%; padding: 16px 24px;">
     <span class="value value--xlarge">{{ water_temp }}°C</span>
     <span class="value">{% if values.water_level.value %}{% if level_diff > 0 %}+{% endif %}{{ level_diff }} cm{% else %}–{% endif %}</span>
+    <svg viewBox="0 0 360 80" style="width: 100%; height: auto; max-height: 80px; margin-top: 12px;">
+      <path d="M8 62 C50 76 90 62 135 40 C175 20 205 6 234 14 C262 22 270 44 258 54 C254 38 228 30 219 45 C210 62 228 72 258 70 C292 68 322 52 352 64" fill="none" stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
   </div>
-</div>
-
-<div class="title_bar">
-  <span class="title">Mythenquai</span>
-  <span class="instance">{{ measured_at }}</span>
 </div>
